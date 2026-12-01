@@ -1,38 +1,43 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3500&pause=900&color=00FF9C&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Mohamed+Kotb+%F0%9F%91%8B;Aspiring+Cybersecurity+Analyst+%F0%9F%9B%A1%EF%B8%8F;Learning+by+doing.+Documenting+everything.;Level+3+of+8+and+climbing+%F0%9F%8E%AE" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3500&pause=900&color=FF2E4D&center=true&vCenter=true&width=760&lines=Hi%2C+I'm+Mohamed+Kotb+%F0%9F%91%8B;Aspiring+Red+Teamer+%2F+Penetration+Tester+%F0%9F%A5%B7;Learning+to+think+like+an+attacker.;Legal+labs+only.+Everything+documented." alt="Typing SVG" />
 
 <br>
 
-![Status](https://img.shields.io/badge/STATUS-Leveling_Up-00ff9c?style=for-the-badge&labelColor=0d1117)
-![Focus](https://img.shields.io/badge/FOCUS-SOC_%7C_Network_Security_%7C_GRC-0d6efd?style=for-the-badge&labelColor=0d1117)
-![Location](https://img.shields.io/badge/BASE-Egypt_🇪🇬-e63946?style=for-the-badge&labelColor=0d1117)
+![Status](https://img.shields.io/badge/STATUS-Leveling_Up-ff2e4d?style=for-the-badge&labelColor=0d1117)
+![Focus](https://img.shields.io/badge/FOCUS-Red_Team_%7C_Pentesting_%7C_Ethical_Hacking-0d6efd?style=for-the-badge&labelColor=0d1117)
+![Base](https://img.shields.io/badge/BASE-Cairo,_Egypt_🇪🇬-1f2937?style=for-the-badge&labelColor=0d1117)
 
 </div>
 
 ---
 
-## 🧑‍💻 Player Profile
+## 🥷 Player Profile
 
 ```text
-╔══════════════════════════════════════════════════╗
-║  PLAYER : Mohamed Kotb                           ║
-║  CLASS  : Aspiring Cybersecurity Analyst         ║
-║  BASE   : Egypt 🇪🇬                               ║
-║  BACKGROUND : Accounting (Commerce) student      ║
-║  MAIN QUEST : Google Cybersecurity Certificate   ║
-║  GOAL   : Land a Junior SOC / Security role      ║
-║  STYLE  : Play first, theory after               ║
-╚══════════════════════════════════════════════════╝
+╔════════════════════════════════════════════════════╗
+║  PLAYER  : Mohamed Kotb                            ║
+║  CLASS   : Aspiring Red Teamer / Pentester         ║
+║  BASE    : Cairo, Egypt 🇪🇬                         ║
+║  BACKGROUND : Accounting (Commerce) student        ║
+║  FOUNDATION : Google Cybersecurity Certificate     ║
+║  NEXT PATH  : Hands-on offensive security labs     ║
+║  GOAL    : Junior Penetration Tester / Red Team    ║
+║  STYLE   : Play first, theory after                ║
+╚════════════════════════════════════════════════════╝
 ```
 
-I believe the fastest way to learn security is to **enter the game and play it**: build, break, fix, then read the theory with real context. This profile is my public quest log. Everything I learn gets documented here.
+I'm building my path into **offensive security**. I'm at the beginning, and I'm documenting every step in public so you can see exactly where I am and how fast I'm moving.
 
-**Why accounting + cybersecurity?** Money, data, and trust are what attackers go after. Understanding financial systems, controls, and audit gives me an angle most beginners don't have, especially for **risk, compliance (GRC), and fraud-related security**.
+I believe you learn attacking by **doing it**: build a lab, break it, understand why it broke, then write it up. I only practice on systems I own or on platforms made for legal practice (TryHackMe, Hack The Box, my own home lab).
+
+**Why accounting + red team?** Most real attacks go after money, data, and trust. Knowing how financial systems, controls, and audits work gives me a different way to look at targets and to explain risk to people who make business decisions.
 
 ---
 
-## 🗺️ Main Quest: Google Cybersecurity Certificate
+## 🗺️ Main Quest: Foundations (Google Cybersecurity Certificate)
+
+Before attacking anything, I'm learning how systems, networks, and defenders work.
 
 | # | Course | Status |
 |---|--------|--------|
@@ -51,12 +56,31 @@ XP BAR  [██████████░░░░░░░░░░░░░�
 
 ---
 
+## ⚔️ Side Quest: The Red Team Path
+
+The stages of an engagement that I'm training for, one by one:
+
+```text
+ RECON ─► ENUMERATION ─► EXPLOITATION ─► PRIV-ESC ─► POST-EXPLOIT ─► REPORT
+```
+
+| Stage | What I'm learning | Status |
+|-------|-------------------|--------|
+| Reconnaissance | Gathering public info about a target (OSINT) | ⏳ Next |
+| Enumeration | Scanning and mapping services and hosts | ⏳ Next |
+| Exploitation | Understanding common vulnerabilities (OWASP Top 10) | 🔒 Planned |
+| Privilege escalation | Linux and Windows misconfigurations | 🔒 Planned |
+| Post-exploitation | Persistence, lateral movement, cleanup | 🔒 Planned |
+| Reporting | Writing clear findings a client can act on | 🔒 Planned |
+
+---
+
 ## 🎯 Current Missions
 
-- 🔥 Finishing **Network Security**: network architecture, firewalls, OS hardening, security zones
-- 🧪 Turning every module into a hands-on mission and writing up what I learned
-- 📁 Building my first public repos (notes, labs, and write-ups)
-- 🐧 Getting ready for **Linux + SQL**, the two tools every analyst lives in
+- 🔥 Finishing **Network Security**: how networks, firewalls, and hardening work (you have to know the walls before you test them)
+- 🐧 Getting ready for **Linux + SQL**, the two things every pentester lives in
+- 🧪 Starting beginner offensive labs on TryHackMe
+- 📁 Publishing my first write-ups here on GitHub
 
 ---
 
@@ -66,16 +90,18 @@ XP BAR  [██████████░░░░░░░░░░░░░�
 |-------|-------|
 | Security fundamentals (CIA triad, threats, attack types) | ![](https://img.shields.io/badge/-Learned-00ff9c?style=flat-square) |
 | Risk management and security frameworks | ![](https://img.shields.io/badge/-Learned-00ff9c?style=flat-square) |
-| Network security (TCP/IP, firewalls, hardening) | ![](https://img.shields.io/badge/-Leveling_up-ffb703?style=flat-square) |
+| Networking (TCP/IP, firewalls, hardening) | ![](https://img.shields.io/badge/-Leveling_up-ffb703?style=flat-square) |
+| Git and GitHub | ![](https://img.shields.io/badge/-Leveling_up-ffb703?style=flat-square) |
 | Linux command line | ![](https://img.shields.io/badge/-Next-0d6efd?style=flat-square) |
 | SQL | ![](https://img.shields.io/badge/-Next-0d6efd?style=flat-square) |
-| Python for security automation | ![](https://img.shields.io/badge/-Planned-6c757d?style=flat-square) |
-| Git and GitHub | ![](https://img.shields.io/badge/-Leveling_up-ffb703?style=flat-square) |
-| Incident detection and response | ![](https://img.shields.io/badge/-Planned-6c757d?style=flat-square) |
+| Nmap and network scanning | ![](https://img.shields.io/badge/-Planned-6c757d?style=flat-square) |
+| Web app security (OWASP Top 10, Burp Suite) | ![](https://img.shields.io/badge/-Planned-6c757d?style=flat-square) |
+| Python for security scripting | ![](https://img.shields.io/badge/-Planned-6c757d?style=flat-square) |
+| Report writing | ![](https://img.shields.io/badge/-Planned-6c757d?style=flat-square) |
 
-**Tools:**
+**Toolbox (learning):**
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
@@ -86,34 +112,41 @@ XP BAR  [██████████░░░░░░░░░░░░░�
 ## 🛣️ Roadmap
 
 ```text
- NOW ───────► NEXT ───────► THEN ───────► GOAL
- Networks     Linux + SQL   Python +      Junior SOC /
- & Security   labs          Detection     Security Analyst
-                            & Response
+ NOW ───────► NEXT ───────────► THEN ──────────► GOAL
+ Networks     Linux + SQL        Pentest labs     Junior Pentester /
+ & Security   + first labs       + certification  Red Team role
 ```
 
-- [ ] Complete all 8 courses of the Google Cybersecurity Certificate
-- [ ] Publish one write-up per course (notes + a hands-on lab)
-- [ ] Build a small Python security automation project (log parser, port checker)
-- [ ] Set up a home lab and document it
-- [ ] Practice on beginner platforms such as TryHackMe and Hack The Box
-- [ ] Earn an entry-level security certification (e.g. Security+)
+- [ ] Finish the Google Cybersecurity Certificate (foundations)
+- [ ] Learn Linux, networking, and Nmap well enough to enumerate a machine
+- [ ] Complete a beginner offensive path on TryHackMe
+- [ ] Solve beginner machines on Hack The Box
+- [ ] Publish a write-up for every lab and course
+- [ ] Build a home lab and document it
+- [ ] Earn an entry-level pentesting certification (e.g. eJPT)
+- [ ] Long term: work toward OSCP
+
+---
+
+## 📓 Write-ups
+
+Write-ups and lab notes will appear here as I publish them.
 
 ---
 
 ## 📫 Let's Connect
 
-I'm open to **mentorship, study partners, and junior opportunities**. If you work in security and have advice for a beginner, I'd love to hear it.
+I'm open to **mentorship, study partners, CTF teammates, and junior opportunities**. If you work in offensive security and have advice for a beginner, I'd really like to hear it.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/mohamed-kotb-a13607444)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mohamed.kotb522606@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-kotb-a13607444)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohamed.kotb522606@gmail.com)
 
 ---
 
 <div align="center">
 
-⭐ *"You don't learn the game by reading the manual. You learn it by playing."* ⭐
+*"You don't learn the game by reading the manual. You learn it by playing."*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff9c,100:0d6efd&height=100&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff2e4d,100:0d6efd&height=100&section=footer" width="100%" />
 
 </div>
