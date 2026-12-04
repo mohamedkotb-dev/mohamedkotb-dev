@@ -43,15 +43,15 @@ Before attacking anything, I'm learning how systems, networks, and defenders wor
 |---|--------|--------|
 | 1 | Foundations of Cybersecurity | ✅ Completed |
 | 2 | Play It Safe: Manage Security Risks | ✅ Completed |
-| 3 | Connect and Protect: Networks and Network Security | 🔥 In progress (73%) |
-| 4 | Tools of the Trade: Linux and SQL | ⏳ Next |
+| 3 | Connect and Protect: Networks and Network Security | ✅ Completed |
+| 4 | Tools of the Trade: Linux and SQL | 🔥 In progress |
 | 5 | Assets, Threats, and Vulnerabilities | 🔒 Locked |
 | 6 | Sound the Alarm: Detection and Response | 🔒 Locked |
 | 7 | Automate Cybersecurity Tasks with Python | 🔒 Locked |
 | 8 | Put It to Work: Prepare for Cybersecurity Jobs | 🔒 Locked |
 
 ```text
-XP BAR  [██████████░░░░░░░░░░░░░░░░░░░░░░]  ~2.7 / 8 courses
+XP BAR  [█████████████░░░░░░░░░░░░░░░░░░░]  3.2 / 8 courses
 ```
 
 ---
@@ -77,10 +77,10 @@ The stages of an engagement that I'm training for, one by one:
 
 ## 🎯 Current Missions
 
-- 🔥 Finishing **Network Security**: how networks, firewalls, and hardening work (you have to know the walls before you test them)
-- 🐧 Getting ready for **Linux + SQL**, the two things every pentester lives in
-- 🧪 Starting beginner offensive labs on TryHackMe
-- 📁 Publishing my first write-ups here on GitHub
+- 🐧 Diving deep into **Linux CLI & SQL** (Course 4 of Google Cybersecurity)
+- 🔬 Practicing packet analysis with **Wireshark** and networking utilities (`ping`, `tracert`, `arp`)
+- 🖥️ Running **Ubuntu Linux** labs inside Oracle VirtualBox
+- 🧪 Starting beginner offensive labs on TryHackMe & documenting write-ups here
 
 ---
 
@@ -90,14 +90,21 @@ The stages of an engagement that I'm training for, one by one:
 |-------|-------|
 | Security fundamentals (CIA triad, threats, attack types) | ![](https://img.shields.io/badge/-Learned-00ff9c?style=flat-square) |
 | Risk management and security frameworks | ![](https://img.shields.io/badge/-Learned-00ff9c?style=flat-square) |
-| Networking (TCP/IP, firewalls, hardening) | ![](https://img.shields.io/badge/-Leveling_up-ffb703?style=flat-square) |
+| Networking (TCP/IP, protocols, firewalls, hardening) | ![](https://img.shields.io/badge/-Learned-00ff9c?style=flat-square) |
+| Security Auditing & Compliance (NIST CSF, PCI DSS, GDPR) | ![](https://img.shields.io/badge/-Learned-00ff9c?style=flat-square) |
+| Packet Analysis (Wireshark) | ![](https://img.shields.io/badge/-Leveling_up-ffb703?style=flat-square) |
 | Git and GitHub | ![](https://img.shields.io/badge/-Leveling_up-ffb703?style=flat-square) |
-| Linux command line | ![](https://img.shields.io/badge/-Next-0d6efd?style=flat-square) |
-| SQL | ![](https://img.shields.io/badge/-Next-0d6efd?style=flat-square) |
+| Linux command line (Ubuntu) | ![](https://img.shields.io/badge/-Leveling_up-ffb703?style=flat-square) |
+| SQL | ![](https://img.shields.io/badge/-Leveling_up-ffb703?style=flat-square) |
 | Nmap and network scanning | ![](https://img.shields.io/badge/-Planned-6c757d?style=flat-square) |
 | Web app security (OWASP Top 10, Burp Suite) | ![](https://img.shields.io/badge/-Planned-6c757d?style=flat-square) |
 | Python for security scripting | ![](https://img.shields.io/badge/-Planned-6c757d?style=flat-square) |
 | Report writing | ![](https://img.shields.io/badge/-Planned-6c757d?style=flat-square) |
+
+
+
+
+
 
 **Toolbox (learning):**
 
@@ -106,17 +113,20 @@ The stages of an engagement that I'm training for, one by one:
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white)
 ---
 
 ## 🛣️ Roadmap
 
 ```text
- NOW ───────► NEXT ───────────► THEN ──────────► GOAL
- Networks     Linux + SQL        Pentest labs     Junior Pentester /
- & Security   + first labs       + certification  Red Team role
+ NOW ──────────► NEXT ───────────► THEN ──────────► GOAL
+ Linux + SQL     Threats, Vulns    Pentest labs     Junior Pentester /
+ & Packet Labs   & Detection       + certification  Red Team role
 ```
 
+- [x] Master networking fundamentals & traffic analysis basics
 - [ ] Finish the Google Cybersecurity Certificate (foundations)
 - [ ] Learn Linux, networking, and Nmap well enough to enumerate a machine
 - [ ] Complete a beginner offensive path on TryHackMe
@@ -128,10 +138,14 @@ The stages of an engagement that I'm training for, one by one:
 
 ---
 
-## 📓 Write-ups
-
-Write-ups and lab notes will appear here as I publish them.
-
+## 📂 Mission Log (case studies)
+ 
+> Scenario-based projects. I write each one like a real report, so a hiring manager can read it in 3 minutes.
+ 
+| Mission | What happened | What it shows |
+|---------|---------------|---------------|
+| [**ICMP Flood (DoS) Incident Report**](https://github.com/mohamedkotb-dev/icmp-dos-incident-report) | A misconfigured firewall let an ICMP ping flood take down a company network for 2 hours | Incident analysis, **NIST CSF** (Identify → Recover), root cause, prevention plan |
+| **Noor Trading Company: Network Security Audit** *(see pinned repo)* | A 25-employee network with a legacy hub, a file server and 3 security alerts | Risk prioritization, audit findings, remediation plan |
 ---
 
 ## 📫 Let's Connect
