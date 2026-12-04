@@ -145,7 +145,7 @@ The stages of an engagement that I'm training for, one by one:
 | Mission | What happened | What it shows |
 |---------|---------------|---------------|
 | [**ICMP Flood (DoS) Incident Report**](https://github.com/mohamedkotb-dev/icmp-dos-incident-report) | A misconfigured firewall let an ICMP ping flood take down a company network for 2 hours | Incident analysis, **NIST CSF** (Identify → Recover), root cause, prevention plan |
-| **Noor Trading Company: Network Security Audit** *(see pinned repo)* | A 25-employee network with a legacy hub, a file server and 3 security alerts | Risk prioritization, audit findings, remediation plan |
+| [**Noor Trading Company: Network Security Audit**](https://github.com/mohamedkotb-dev/noor-company-network-audit) | A 25-employee network with a legacy hub, a file server and 3 security alerts | Risk prioritization, audit findings, remediation plan |
 ---
 
 ## 📫 Let's Connect
