@@ -44,14 +44,15 @@ Before attacking anything, I'm learning how systems, networks, and defenders wor
 | 1 | Foundations of Cybersecurity | ✅ Completed |
 | 2 | Play It Safe: Manage Security Risks | ✅ Completed |
 | 3 | Connect and Protect: Networks and Network Security | ✅ Completed |
-| 4 | Tools of the Trade: Linux and SQL | 🔥 In progress |
+| 4 | Tools of the Trade: Linux and SQL | ✅ Completed |
 | 5 | Assets, Threats, and Vulnerabilities | 🔒 Locked |
 | 6 | Sound the Alarm: Detection and Response | 🔒 Locked |
 | 7 | Automate Cybersecurity Tasks with Python | 🔒 Locked |
 | 8 | Put It to Work: Prepare for Cybersecurity Jobs | 🔒 Locked |
+| 9 | Accelerate Your Job Search with AI | 🔒 Locked |
 
 ```text
-XP BAR  [█████████████░░░░░░░░░░░░░░░░░░░]  3.2 / 8 courses
+XP BAR  [██████████████░░░░░░░░░░░░░░░░░░░░]  4.0 / 9 courses
 ```
 
 ---
@@ -77,7 +78,8 @@ The stages of an engagement that I'm training for, one by one:
 
 ## 🎯 Current Missions
 
-- 🐧 Diving deep into **Linux CLI & SQL** (Course 4 of Google Cybersecurity)
+- ✅ Completed **Linux CLI & SQL** (Course 4 of Google Cybersecurity), with write-ups in the Mission Log
+- 🎯 Next up: **Assets, Threats, and Vulnerabilities** (Course 5 of Google Cybersecurity)
 - 🔬 Practicing packet analysis with **Wireshark** and networking utilities (`ping`, `tracert`, `arp`)
 - 🖥️ Running **Ubuntu Linux** labs inside Oracle VirtualBox
 - 🧪 Starting beginner offensive labs on TryHackMe & documenting write-ups here
@@ -92,10 +94,11 @@ The stages of an engagement that I'm training for, one by one:
 | Risk management and security frameworks | ![](https://img.shields.io/badge/-Learned-00ff9c?style=flat-square) |
 | Networking (TCP/IP, protocols, firewalls, hardening) | ![](https://img.shields.io/badge/-Learned-00ff9c?style=flat-square) |
 | Security Auditing & Compliance (NIST CSF, PCI DSS, GDPR) | ![](https://img.shields.io/badge/-Learned-00ff9c?style=flat-square) |
+| Linux command line, file system & file management (Bash) | ![](https://img.shields.io/badge/-Learned-00ff9c?style=flat-square) |
+| SQL & relational databases (queries, AND/OR/NOT filters) | ![](https://img.shields.io/badge/-Learned-00ff9c?style=flat-square) |
+| Authentication & authorization (Linux file permissions) | ![](https://img.shields.io/badge/-Learned-00ff9c?style=flat-square) |
 | Packet Analysis (Wireshark) | ![](https://img.shields.io/badge/-Leveling_up-ffb703?style=flat-square) |
 | Git and GitHub | ![](https://img.shields.io/badge/-Leveling_up-ffb703?style=flat-square) |
-| Linux command line (Ubuntu) | ![](https://img.shields.io/badge/-Leveling_up-ffb703?style=flat-square) |
-| SQL | ![](https://img.shields.io/badge/-Leveling_up-ffb703?style=flat-square) |
 | Nmap and network scanning | ![](https://img.shields.io/badge/-Planned-6c757d?style=flat-square) |
 | Web app security (OWASP Top 10, Burp Suite) | ![](https://img.shields.io/badge/-Planned-6c757d?style=flat-square) |
 | Python for security scripting | ![](https://img.shields.io/badge/-Planned-6c757d?style=flat-square) |
@@ -122,8 +125,8 @@ The stages of an engagement that I'm training for, one by one:
 
 ```text
  NOW ──────────► NEXT ───────────► THEN ──────────► GOAL
- Linux + SQL     Threats, Vulns    Pentest labs     Junior Pentester /
- & Packet Labs   & Detection       + certification  Red Team role
+ Assets, Threats Detection &       Pentest labs     Junior Pentester /
+ & Packet Labs   Response          + certification  Red Team role
 ```
 
 - [x] Master networking fundamentals & traffic analysis basics
@@ -146,6 +149,8 @@ The stages of an engagement that I'm training for, one by one:
 |---------|---------------|---------------|
 | [**ICMP Flood (DoS) Incident Report**](https://github.com/mohamedkotb-dev/icmp-dos-incident-report) | A misconfigured firewall let an ICMP ping flood take down a company network for 2 hours | Incident analysis, **NIST CSF** (Identify → Recover), root cause, prevention plan |
 | [**Noor Trading Company: Network Security Audit**](https://github.com/mohamedkotb-dev/noor-company-network-audit) | A 25-employee network with a legacy hub, a file server and 3 security alerts | Risk prioritization, audit findings, remediation plan |
+| [**Linux File Permissions Audit**](https://github.com/mohamedkotb-dev/linux-file-permissions-lab) | A shared project folder had files open wider than they should be, so I audited it and fixed it with `chmod` | Linux CLI, file permissions, authorization, **least privilege** |
+| [**SQL Filtering for Security Investigations**](https://github.com/mohamedkotb-dev/sql-filters-security-lab) | Suspicious logins and a round of machine updates, so I wrote 6 queries to pull exactly the records needed | SQL, **AND / OR / NOT / LIKE**, log analysis, asset management |
 ---
 
 ## 📫 Let's Connect
