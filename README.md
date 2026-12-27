@@ -45,14 +45,14 @@ Before attacking anything, I'm learning how systems, networks, and defenders wor
 | 2 | Play It Safe: Manage Security Risks | ✅ Completed |
 | 3 | Connect and Protect: Networks and Network Security | ✅ Completed |
 | 4 | Tools of the Trade: Linux and SQL | ✅ Completed |
-| 5 | Assets, Threats, and Vulnerabilities | 🔒 Locked |
-| 6 | Sound the Alarm: Detection and Response | 🔒 Locked |
+| 5 | Assets, Threats, and Vulnerabilities | ✅ Completed |
+| 6 | Sound the Alarm: Detection and Response | 🔥 In progress |
 | 7 | Automate Cybersecurity Tasks with Python | 🔒 Locked |
 | 8 | Put It to Work: Prepare for Cybersecurity Jobs | 🔒 Locked |
 | 9 | Accelerate Your Job Search with AI | 🔒 Locked |
 
 ```text
-XP BAR  [██████████████░░░░░░░░░░░░░░░░░░░░]  4.0 / 9 courses
+XP BAR  [██████████████████░░░░░░░░░░░░░░]  5.0 / 9 courses
 ```
 
 ---
@@ -78,8 +78,8 @@ The stages of an engagement that I'm training for, one by one:
 
 ## 🎯 Current Missions
 
-- ✅ Completed **Linux CLI & SQL** (Course 4 of Google Cybersecurity), with write-ups in the Mission Log
-- 🎯 Next up: **Assets, Threats, and Vulnerabilities** (Course 5 of Google Cybersecurity)
+- ✅ Completed **Assets, Threats, and Vulnerabilities** (Course 5 of Google Cybersecurity)
+- 🔥 Currently in **Sound the Alarm: Detection and Response** (Course 6), keeping an Incident Handler's Journal
 - 🔬 Practicing packet analysis with **Wireshark** and networking utilities (`ping`, `tracert`, `arp`)
 - 🖥️ Running **Ubuntu Linux** labs inside Oracle VirtualBox
 - 🧪 Starting beginner offensive labs on TryHackMe & documenting write-ups here
@@ -97,6 +97,9 @@ The stages of an engagement that I'm training for, one by one:
 | Linux command line, file system & file management (Bash) | ![](https://img.shields.io/badge/-Learned-00ff9c?style=flat-square) |
 | SQL & relational databases (queries, AND/OR/NOT filters) | ![](https://img.shields.io/badge/-Learned-00ff9c?style=flat-square) |
 | Authentication & authorization (Linux file permissions) | ![](https://img.shields.io/badge/-Learned-00ff9c?style=flat-square) |
+| Asset classification, attack surface & threat modeling | ![](https://img.shields.io/badge/-Learned-00ff9c?style=flat-square) |
+| Vulnerability assessment & management | ![](https://img.shields.io/badge/-Learned-00ff9c?style=flat-square) |
+| Encryption & cryptography basics | ![](https://img.shields.io/badge/-Learned-00ff9c?style=flat-square) |
 | Packet Analysis (Wireshark) | ![](https://img.shields.io/badge/-Leveling_up-ffb703?style=flat-square) |
 | Git and GitHub | ![](https://img.shields.io/badge/-Leveling_up-ffb703?style=flat-square) |
 | Nmap and network scanning | ![](https://img.shields.io/badge/-Planned-6c757d?style=flat-square) |
@@ -124,9 +127,9 @@ The stages of an engagement that I'm training for, one by one:
 ## 🛣️ Roadmap
 
 ```text
- NOW ──────────► NEXT ───────────► THEN ──────────► GOAL
- Assets, Threats Detection &       Pentest labs     Junior Pentester /
- & Packet Labs   Response          + certification  Red Team role
+  NOW ──────────► NEXT ───────────► THEN ──────────► GOAL
+ Detection &     Python for        Pentest labs     Junior Pentester /
+ Response Labs   Security Tasks    + certification  Red Team role
 ```
 
 - [x] Master networking fundamentals & traffic analysis basics
