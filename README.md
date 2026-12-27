@@ -151,6 +151,7 @@ The stages of an engagement that I'm training for, one by one:
 | [**Noor Trading Company: Network Security Audit**](https://github.com/mohamedkotb-dev/noor-company-network-audit) | A 25-employee network with a legacy hub, a file server and 3 security alerts | Risk prioritization, audit findings, remediation plan |
 | [**Linux File Permissions Audit**](https://github.com/mohamedkotb-dev/linux-file-permissions-lab) | A shared project folder had files open wider than they should be, so I audited it and fixed it with `chmod` | Linux CLI, file permissions, authorization, **least privilege** |
 | [**SQL Filtering for Security Investigations**](https://github.com/mohamedkotb-dev/sql-filters-security-lab) | Suspicious logins and a round of machine updates, so I wrote 6 queries to pull exactly the records needed | SQL, **AND / OR / NOT / LIKE**, log analysis, asset management |
+| [**Incident Handler's Journal**](https://github.com/mohamedkotb-dev/incident-handlers-journal) | A clinic's files were encrypted after a phishing email, so I documented it with the 5 W's and a prevention plan | Incident documentation, **phishing and ransomware** analysis |
 ---
 
 ## 📫 Let's Connect
